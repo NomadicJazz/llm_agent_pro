@@ -1,0 +1,28 @@
+[tool.poetry]
+name = "llm_agent_pro"
+version = "0.1.0"
+description = "A Python project for building AI agents with OpenAI, REPL, and multiple search tools."
+authors = ["Johnny Walker <youremail@example.com>"]
+license = "MIT"
+readme = "README.md"
+packages = [{ include = "llm_agents" }]
+
+[tool.poetry.dependencies]
+python = "^3.11"
+openai = ">=0.27.0"
+pydantic = ">=1.10.5"
+requests = ">=2.28.2"
+beautifulsoup4 = ">=4.12.2"
+google-api-python-client = ">=2.83.0"
+google-search-results = ">=2.4.2"
+serpapi = ">=1.0.0"
+
+[tool.poetry.dev-dependencies]
+pytest = "^7.4.0"
+flake8 = "^6.1.0"
+black = "^23.9.1"
+isort = "^6.0.0"
+
+[build-system]
+requires = ["poetry-core>=1.5.1"]
+build-backend = "poetry.core.masonry.api"
